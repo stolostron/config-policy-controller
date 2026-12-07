@@ -9,4 +9,4 @@ on:
 jobs:
   fw-kind-tests:
     name: KinD
-    uses: stolostron/governance-policy-framework/.github/workflows/kind.yml@dedb66750d308ddc111793f6e418ddc2f738393a # main
+    uses: stolostron/governance-policy-framework/.github/workflows/kind.yml@fee1bd9387605c4dab89536cfd6ee9f8df73e4bc # main
