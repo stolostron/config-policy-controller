@@ -9,6 +9,6 @@ on:
 
 jobs:
   sonarcloud:
-    uses: stolostron/governance-policy-framework/.github/workflows/sonarcloud.yml@cb01060d026fa37c681ccfdba33dde3ec8035ada # main
+    uses: stolostron/governance-policy-framework/.github/workflows/sonarcloud.yml@fee1bd9387605c4dab89536cfd6ee9f8df73e4bc # main
     secrets:
       SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
